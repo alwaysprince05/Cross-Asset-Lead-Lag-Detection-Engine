@@ -1,4 +1,4 @@
-## dev/creator = tubakhxn
+## dev/creator = alwaysprince05
 
 # Cross-Asset Lead-Lag Detection Engine
 <img width="2385" height="1398" alt="image" src="https://github.com/user-attachments/assets/dc5a864c-a40b-4d59-a3e2-7639561e54bc" />
